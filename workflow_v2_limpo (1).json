@@ -1,0 +1,2726 @@
+{
+  "name": "My workflow 2",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 11
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.3,
+      "position": [
+        -992,
+        -16
+      ],
+      "id": "94978eec-b5af-49d8-b240-c187823ec5cc",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {
+        "url": "https://api.adzuna.com/v1/api/jobs/br/search/1",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "app_id",
+              "value": "SEU_ADZUNA_APP_ID"
+            },
+            {
+              "name": "app_key",
+              "value": "SEU_ADZUNA_APP_KEY"
+            },
+            {
+              "name": "results_per_page",
+              "value": "50"
+            },
+            {
+              "name": "what_or",
+              "value": "estagio tecnologia suporte dados sistemas infraestrutura python sql bi analytics power dashboard service desk helpdesk implantacao redes cloud devops desenvolvimento programacao stefanini tivit totvs nubank ifood amazon bradesco itau ciee nube espro companhia estagios eureca"
+            },
+            {
+              "name": "where",
+              "value": "São Paulo"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -16,
+        -1104
+      ],
+      "id": "107f1fa6-11fc-4dd2-b739-eca3ce375927",
+      "name": "Adzuna - Estágio TI"
+    },
+    {
+      "parameters": {
+        "url": "https://api.adzuna.com/v1/api/jobs/br/search/1",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "app_id",
+              "value": "SEU_ADZUNA_APP_ID"
+            },
+            {
+              "name": "app_key",
+              "value": "SEU_ADZUNA_APP_KEY"
+            },
+            {
+              "name": "results_per_page",
+              "value": "50"
+            },
+            {
+              "name": "what_or",
+              "value": "suporte tecnico analista sistemas dados infraestrutura helpdesk implantacao redes cloud devops programador desenvolvedor sql python bi power dashboard operador informatica stefanini tivit totvs capgemini cognizant dxc ntt atos wipro lanlink logicalis sonda"
+            },
+            {
+              "name": "where",
+              "value": "São Paulo"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -16,
+        -928
+      ],
+      "id": "aa801c06-e0f0-4bd6-a6ef-1d67775e5cfb",
+      "name": "Adzuna - CLT TI Geral"
+    },
+    {
+      "parameters": {
+        "url": "https://api.adzuna.com/v1/api/jobs/br/search/1",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "app_id",
+              "value": "SEU_ADZUNA_APP_ID"
+            },
+            {
+              "name": "app_key",
+              "value": "SEU_ADZUNA_APP_KEY"
+            },
+            {
+              "name": "results_per_page",
+              "value": "50"
+            },
+            {
+              "name": "what_or",
+              "value": "tasy mv siga sistemas hospitalares saude informatica hospitalar suporte hospitalar analista hospitalar implantacao sistemas einstein sirio beneficencia santa casa fleury dasa hcor sabara oswaldo cruz spdm seconci hapvida unimed amil prevent senior santa catarina santa marcelina incor icesp hcfmusp"
+            },
+            {
+              "name": "where",
+              "value": "São Paulo"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -16,
+        -752
+      ],
+      "id": "69e0812b-5db2-498a-a0fe-fa7ee9c2893b",
+      "name": "Adzuna - CLT TI Hospitalar:"
+    },
+    {
+      "parameters": {
+        "url": "https://api.adzuna.com/v1/api/jobs/br/search/1",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "app_id",
+              "value": "SEU_ADZUNA_APP_ID"
+            },
+            {
+              "name": "app_key",
+              "value": "SEU_ADZUNA_APP_KEY"
+            },
+            {
+              "name": "results_per_page",
+              "value": "50"
+            },
+            {
+              "name": "what_or",
+              "value": "escrituraria auxiliar administrativo hospitalar assistente administrativo hospitalar recepcionista hospitalar agendamento regulacao nir ambulatorio atendente hospitalar einstein sirio beneficencia santa casa fleury dasa hcor sabara oswaldo cruz spdm seconci hapvida unimed amil prevent senior santa catarina"
+            },
+            {
+              "name": "where",
+              "value": "São Paulo"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -16,
+        -560
+      ],
+      "id": "f12c80bb-e433-45a0-a839-565adf0f4872",
+      "name": "Adzuna - CLT Adm Hospitalar:",
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "url": "https://api.adzuna.com/v1/api/jobs/br/search/1",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "app_id",
+              "value": "SEU_ADZUNA_APP_ID"
+            },
+            {
+              "name": "app_key",
+              "value": "SEU_ADZUNA_APP_KEY"
+            },
+            {
+              "name": "results_per_page",
+              "value": "50"
+            },
+            {
+              "name": "what_or",
+              "value": "assistente administrativo auxiliar administrativo recepcionista atendente backoffice operacional escrituraria agendamento suporte administrativo porto seguro bradesco itau santander shopee nestle amazon penso senac"
+            },
+            {
+              "name": "where",
+              "value": "São Paulo"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -16,
+        -368
+      ],
+      "id": "7a546d6b-fd29-4660-861a-edf455ee8bb6",
+      "name": "Adzuna - CLT Adm Geral:"
+    },
+    {
+      "parameters": {
+        "url": "https://jsearch.p.rapidapi.com/search-v2",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "query",
+              "value": "estágio TI tecnologia São Paulo"
+            },
+            {
+              "name": "page",
+              "value": "1"
+            },
+            {
+              "name": "num_pages",
+              "value": "1"
+            },
+            {
+              "name": "date_posted",
+              "value": "week"
+            },
+            {
+              "name": "country",
+              "value": "BR"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-RapidAPI-Key",
+              "value": "SEU_JSEARCH_API_KEY"
+            },
+            {
+              "name": "X-RapidAPI-Host",
+              "value": "jsearch.p.rapidapi.com"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -16,
+        -160
+      ],
+      "id": "52e6d062-2083-4ed4-90ae-4547f64f6f60",
+      "name": "JSearch - Estágio TI"
+    },
+    {
+      "parameters": {
+        "url": "https://jsearch.p.rapidapi.com/search-v2",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "query",
+              "value": "analista auxiliar suporte tecnico dados infraestrutura junior Sao Paulo"
+            },
+            {
+              "name": "page",
+              "value": "1"
+            },
+            {
+              "name": "num_pages",
+              "value": "1"
+            },
+            {
+              "name": "date_posted",
+              "value": "week"
+            },
+            {
+              "name": "country",
+              "value": "BR"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-RapidAPI-Key",
+              "value": "SEU_JSEARCH_API_KEY"
+            },
+            {
+              "name": "X-RapidAPI-Host",
+              "value": "jsearch.p.rapidapi.com"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -16,
+        16
+      ],
+      "id": "b144057f-e4e7-4396-a0af-104a4eb7074b",
+      "name": "JSearch - CLT TI Geral"
+    },
+    {
+      "parameters": {
+        "url": "https://jsearch.p.rapidapi.com/search-v2",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "query",
+              "value": "TI hospitalar sistemas saude suporte hospitalar Sao Paulo"
+            },
+            {
+              "name": "page",
+              "value": "1"
+            },
+            {
+              "name": "num_pages",
+              "value": "1"
+            },
+            {
+              "name": "date_posted",
+              "value": "week"
+            },
+            {
+              "name": "country",
+              "value": "BR"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-RapidAPI-Key",
+              "value": "SEU_JSEARCH_API_KEY"
+            },
+            {
+              "name": "X-RapidAPI-Host",
+              "value": "jsearch.p.rapidapi.com"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -16,
+        208
+      ],
+      "id": "d0c5e836-faa6-43ae-80ba-a1dc69cfe458",
+      "name": "JSearch - CLT TI Hospitalar"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://jooble.org/api/SEU_JOOBLE_API_KEY",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"keywords\": \"estagio TI tecnologia suporte dados sistemas\",\n  \"location\": \"São Paulo\",\n  \"page\": 1\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -16,
+        384
+      ],
+      "id": "5ef000ff-2187-4780-98cf-8e0816338ead",
+      "name": "Jooble - Estágio TI"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://jooble.org/api/SEU_JOOBLE_API_KEY",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"keywords\": \"analista suporte tecnico dados infraestrutura junior helpdesk service desk\",\n  \"location\": \"São Paulo\",\n  \"page\": 1\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -16,
+        576
+      ],
+      "id": "be09e5ee-bac0-4c27-a2d4-dd344b839a56",
+      "name": "Jooble - CLT TI Geral"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://jooble.org/api/SEU_JOOBLE_API_KEY",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"keywords\": \"TI hospitalar sistemas saude tasy mv suporte hospitalar analista hospitalar\",\n  \"location\": \"São Paulo\",\n  \"page\": 1\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -16,
+        784
+      ],
+      "id": "ddab3741-291a-4f20-abad-4854acf1f20b",
+      "name": "Jooble - CLT TI Hospitalar"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://jooble.org/api/SEU_JOOBLE_API_KEY",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"keywords\": \"escrituraria auxiliar administrativo hospitalar recepcionista agendamento regulacao nir ambulatorio\",\n  \"location\": \"São Paulo\",\n  \"page\": 1\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -16,
+        992
+      ],
+      "id": "8e297c3f-4750-47cd-9f2c-dd62f397c3f7",
+      "name": "Jooble - CLT Adm Hospitalar"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://jooble.org/api/SEU_JOOBLE_API_KEY",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"keywords\": \"assistente auxiliar administrativo recepcionista atendente backoffice operacional\",\n  \"location\": \"São Paulo\",\n  \"page\": 1\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -16,
+        1216
+      ],
+      "id": "be941781-0bca-4bac-b88a-9222b0ecd312",
+      "name": "Jooble - CLT Adm Geral"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "results",
+        "include": "allOtherFields",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        224,
+        -1104
+      ],
+      "id": "be8ca0c5-7346-4918-a9af-4c60dcc5e635",
+      "name": "Split - Adzuna Estágio TI"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "5e77d81b-4e52-4881-b441-6251027b1666",
+              "name": "categoria",
+              "value": "Estágio TI",
+              "type": "string"
+            },
+            {
+              "id": "dbb5f61e-95b3-4ad5-950e-ef8c744a0157",
+              "name": "fonte",
+              "value": "adzuna",
+              "type": "string"
+            },
+            {
+              "id": "c0d918d8-0a0f-4bac-a7c5-a246fc567010",
+              "name": "titulo",
+              "value": "={{ $json.title }}",
+              "type": "string"
+            },
+            {
+              "id": "82f135d3-7932-4d0d-99cc-4690794849dd",
+              "name": "empresa",
+              "value": "={{ $json.company.display_name }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        464,
+        -1104
+      ],
+      "id": "1c93baf7-0c69-4060-a675-e9625cb531a3",
+      "name": "Set - Adzuna Estágio TI"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "results",
+        "include": "allOtherFields",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        224,
+        -752
+      ],
+      "id": "621e0a14-c320-4506-a764-564ac5f31a47",
+      "name": "Split - Adzuna CLT TI Hospitalar"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "5e77d81b-4e52-4881-b441-6251027b1666",
+              "name": "categoria",
+              "value": "CLT TI Hospitalar",
+              "type": "string"
+            },
+            {
+              "id": "dbb5f61e-95b3-4ad5-950e-ef8c744a0157",
+              "name": "fonte",
+              "value": "adzuna",
+              "type": "string"
+            },
+            {
+              "id": "d0e8ad65-1fcf-4b6b-8fa4-7722df7fce5f",
+              "name": "titulo",
+              "value": "={{ $json.title }}",
+              "type": "string"
+            },
+            {
+              "id": "5f0bea64-a96a-4282-b5d1-e4a63a2f222c",
+              "name": "empresa",
+              "value": "={{ $json.company.display_name }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        464,
+        -752
+      ],
+      "id": "b64658ce-e333-40fa-8bc0-fba70123b820",
+      "name": "Set - Adzuna CLT TI Hospitalar"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "5e77d81b-4e52-4881-b441-6251027b1666",
+              "name": "categoria",
+              "value": "CLT TI Geral",
+              "type": "string"
+            },
+            {
+              "id": "dbb5f61e-95b3-4ad5-950e-ef8c744a0157",
+              "name": "fonte",
+              "value": "adzuna",
+              "type": "string"
+            },
+            {
+              "id": "da710a00-3a45-42cf-8465-b58ef81af973",
+              "name": "titulo",
+              "value": "={{ $json.title }}",
+              "type": "string"
+            },
+            {
+              "id": "7546dcab-1000-43a3-a398-3f2a0bca1aa6",
+              "name": "empresa",
+              "value": "={{ $json.company.display_name }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        464,
+        -928
+      ],
+      "id": "c75e946f-b6b0-4645-8a5f-54af9b14f60e",
+      "name": "Set - Adzuna CLT TI Geral"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "results",
+        "include": "allOtherFields",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        224,
+        -928
+      ],
+      "id": "fc5baf6f-385a-40aa-9691-70a47526b8d7",
+      "name": "Split - Adzuna CLT TI Geral"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "results",
+        "include": "allOtherFields",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        224,
+        -560
+      ],
+      "id": "6785983c-170d-4ccc-a3aa-07529241dbe8",
+      "name": "Split - Adzuna CLT Adm Hospitalar"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "results",
+        "include": "allOtherFields",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        224,
+        -368
+      ],
+      "id": "a3eefb66-636a-41ce-a6ae-690e092b4789",
+      "name": "Split - Adzuna CLT Adm Geral"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "5e77d81b-4e52-4881-b441-6251027b1666",
+              "name": "categoria",
+              "value": "CLT Adm Hospitalar",
+              "type": "string"
+            },
+            {
+              "id": "dbb5f61e-95b3-4ad5-950e-ef8c744a0157",
+              "name": "fonte",
+              "value": "adzuna",
+              "type": "string"
+            },
+            {
+              "id": "ed5d9fe3-b782-4b81-98fb-7564c5e5ce88",
+              "name": "titulo",
+              "value": "={{ $json.title }}",
+              "type": "string"
+            },
+            {
+              "id": "623ed37c-cdb1-4993-ade8-eb5aa227f3d2",
+              "name": "empresa",
+              "value": "={{ $json.company.display_name }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        464,
+        -560
+      ],
+      "id": "25f4703a-9874-49bb-852b-fb022c4cc150",
+      "name": "Set - Adzuna CLT Adm Hospitalar"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "5e77d81b-4e52-4881-b441-6251027b1666",
+              "name": "categoria",
+              "value": "CLT Adm Geral",
+              "type": "string"
+            },
+            {
+              "id": "dbb5f61e-95b3-4ad5-950e-ef8c744a0157",
+              "name": "fonte",
+              "value": "adzuna",
+              "type": "string"
+            },
+            {
+              "id": "5291253c-a306-4a52-8417-33f616b05a65",
+              "name": "titulo",
+              "value": "={{ $json.title }}",
+              "type": "string"
+            },
+            {
+              "id": "2cb4c55c-38c3-4bba-a570-d60dc05c0018",
+              "name": "empresa",
+              "value": "={{ $json.company.display_name }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        464,
+        -368
+      ],
+      "id": "de7b3e51-23a7-431d-b55e-8294bba911e5",
+      "name": "Set - Adzuna CLT Adm Geral"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "data",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        224,
+        -160
+      ],
+      "id": "3af03484-3a77-456f-8c64-062c426968d4",
+      "name": "Split - JSearch Estagio TI"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "9c5ce8df-3891-4f0f-b2d0-d5b813cef595",
+              "name": "categoria",
+              "value": "Estágio TI",
+              "type": "string"
+            },
+            {
+              "id": "8b447f03-a3be-4000-8df4-06796c9326bb",
+              "name": "fonte",
+              "value": "JSearch",
+              "type": "string"
+            },
+            {
+              "id": "0d0c8274-f64f-4eef-b38a-0ced9d996329",
+              "name": "titulo",
+              "value": "={{ $json.job_title }}",
+              "type": "string"
+            },
+            {
+              "id": "01afdc56-b33f-4278-8277-0d1b7e5cf44d",
+              "name": "empresa",
+              "value": "={{ $json.employer_name }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        464,
+        -160
+      ],
+      "id": "c4bdfae3-01a6-4834-a12f-6a2a1e4eca47",
+      "name": "Set - JSearch Estagio TI"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "data",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        224,
+        16
+      ],
+      "id": "c6dbb72d-7ba1-4d75-bbb4-c0d0f71bd3df",
+      "name": "Split - JSearch CLT Ti Geral"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "9c5ce8df-3891-4f0f-b2d0-d5b813cef595",
+              "name": "categoria",
+              "value": "CLT Ti Geral",
+              "type": "string"
+            },
+            {
+              "id": "8b447f03-a3be-4000-8df4-06796c9326bb",
+              "name": "fonte",
+              "value": "JSearch",
+              "type": "string"
+            },
+            {
+              "id": "5ad7ad94-fbc1-4b8a-bec9-24ce9c25e660",
+              "name": "titulo",
+              "value": "={{ $json.job_title }}{{ $json[\"0\"].job_title }}",
+              "type": "string"
+            },
+            {
+              "id": "0f7ef8f1-07f8-4337-9750-665561935f1b",
+              "name": "empresa",
+              "value": "={{ $json.employer_name }}{{ $json[\"0\"].employer_name }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        464,
+        16
+      ],
+      "id": "70df28e8-b306-432f-b58e-0a176345deb1",
+      "name": "Set - JSearch CLT TI Geral"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "data",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        224,
+        208
+      ],
+      "id": "701a49c3-1752-472b-b992-225a8cf49bc4",
+      "name": "Split - JSearch CLT Ti Hospitalar"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "9c5ce8df-3891-4f0f-b2d0-d5b813cef595",
+              "name": "categoria",
+              "value": "CLT TI Hospitalar",
+              "type": "string"
+            },
+            {
+              "id": "8b447f03-a3be-4000-8df4-06796c9326bb",
+              "name": "fonte",
+              "value": "JSearch",
+              "type": "string"
+            },
+            {
+              "id": "77151437-a790-4fd5-a10c-fa63da18030d",
+              "name": "titulo",
+              "value": "={{ $json.job_title }}",
+              "type": "string"
+            },
+            {
+              "id": "fecf4066-52e4-4706-bfa8-f917aede7b90",
+              "name": "empresa",
+              "value": "={{ $json.employer_name }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        464,
+        208
+      ],
+      "id": "53b7be36-5dc6-4ec0-bf24-2247ce3161e4",
+      "name": "Set - JSearch CLT TI Hospitalar"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "jobs",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        224,
+        384
+      ],
+      "id": "52f6d1d1-4af4-4ddb-b988-849ff621b009",
+      "name": "Split - Jooble Estagio TI"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "9c5ce8df-3891-4f0f-b2d0-d5b813cef595",
+              "name": "categoria",
+              "value": "Estagio TI",
+              "type": "string"
+            },
+            {
+              "id": "8b447f03-a3be-4000-8df4-06796c9326bb",
+              "name": "fonte",
+              "value": "Jooble",
+              "type": "string"
+            },
+            {
+              "id": "5280d117-5aa1-40d4-a9f2-acabdffb59c0",
+              "name": "titulo",
+              "value": "={{ $json.title }}",
+              "type": "string"
+            },
+            {
+              "id": "e57e26a7-fcf0-447e-aac0-43dbafd27712",
+              "name": "empresa",
+              "value": "={{ $json.company }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        464,
+        384
+      ],
+      "id": "19c1d19f-d7d0-4819-ac51-062aa6383ae0",
+      "name": "Set - Jooble Estagio TI"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "9c5ce8df-3891-4f0f-b2d0-d5b813cef595",
+              "name": "categoria",
+              "value": "CLT TI Geral",
+              "type": "string"
+            },
+            {
+              "id": "8b447f03-a3be-4000-8df4-06796c9326bb",
+              "name": "fonte",
+              "value": "Jooble",
+              "type": "string"
+            },
+            {
+              "id": "4e8306cd-2936-43a6-b913-e0e3d3357660",
+              "name": "titulo",
+              "value": "={{ $json.title }}",
+              "type": "string"
+            },
+            {
+              "id": "e2df6387-d782-4cc6-a272-c86484738b96",
+              "name": "empresa",
+              "value": "={{ $json.company }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        464,
+        576
+      ],
+      "id": "c1da50b1-3e53-429d-880c-e8b3c9b35c09",
+      "name": "Set - Jooble CLT TI Geral"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "jobs",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        224,
+        576
+      ],
+      "id": "93b8297d-6fad-4428-9af4-3488865350e7",
+      "name": "Split - Jooble CLT TI Geral"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "jobs",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        224,
+        784
+      ],
+      "id": "b8228e34-bf4d-479a-b857-1a0f8e4abea5",
+      "name": "Split - Jooble CLT TI Hospitalar"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "9c5ce8df-3891-4f0f-b2d0-d5b813cef595",
+              "name": "categoria",
+              "value": "CLT TI Hospitalar",
+              "type": "string"
+            },
+            {
+              "id": "8b447f03-a3be-4000-8df4-06796c9326bb",
+              "name": "fonte",
+              "value": "Jooble",
+              "type": "string"
+            },
+            {
+              "id": "d85778cb-4320-4472-a9ec-ec85ffb121ec",
+              "name": "titulo",
+              "value": "={{ $json.title }}",
+              "type": "string"
+            },
+            {
+              "id": "3fcfc5ec-87f0-4aca-abe7-f01db89120fa",
+              "name": "empresa",
+              "value": "={{ $json.company }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        464,
+        784
+      ],
+      "id": "074fef7b-1250-406e-bcbe-78dd9cd7c56c",
+      "name": "Split - Jooble CLT TI Hospitalar1"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "jobs",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        224,
+        992
+      ],
+      "id": "765a284f-1859-446f-b974-fa3d29977d2f",
+      "name": "Split - Jooble CLT Adm Hospitalar"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "9c5ce8df-3891-4f0f-b2d0-d5b813cef595",
+              "name": "categoria",
+              "value": "CLT Adm Hospitalar",
+              "type": "string"
+            },
+            {
+              "id": "8b447f03-a3be-4000-8df4-06796c9326bb",
+              "name": "fonte",
+              "value": "Jooble",
+              "type": "string"
+            },
+            {
+              "id": "ed51e40c-8508-4043-8944-5eb0d9b99a75",
+              "name": "titulo",
+              "value": "={{ $json.title }}",
+              "type": "string"
+            },
+            {
+              "id": "ca213292-5d9e-4396-8497-674f53fea96f",
+              "name": "empresa",
+              "value": "={{ $json.company }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        464,
+        992
+      ],
+      "id": "1019d795-f28d-4ed1-a20d-8f2d0eb03ed1",
+      "name": "Set - Jooble CLT Adm Hospitalar"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "jobs",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        240,
+        1216
+      ],
+      "id": "48f07ce1-6a23-4f88-b366-7bf9bf9a266a",
+      "name": "Split - Jooble CLT Adm Geral"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "9c5ce8df-3891-4f0f-b2d0-d5b813cef595",
+              "name": "categoria",
+              "value": "CLT Adm Geral",
+              "type": "string"
+            },
+            {
+              "id": "8b447f03-a3be-4000-8df4-06796c9326bb",
+              "name": "fonte",
+              "value": "Jooble",
+              "type": "string"
+            },
+            {
+              "id": "a96bb42f-498e-4caf-9efc-8b2b898f0e6a",
+              "name": "titulo",
+              "value": "={{ $json.title }}",
+              "type": "string"
+            },
+            {
+              "id": "871cbe6e-99ea-4279-b88b-f3b7ad8349cb",
+              "name": "empresa",
+              "value": "={{ $json.company }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        464,
+        1216
+      ],
+      "id": "a01aae2b-7eaf-49cc-bed7-063577986777",
+      "name": "Set - Jooble CLT Adm Geral"
+    },
+    {
+      "parameters": {
+        "compare": "selectedFields",
+        "fieldsToCompare": "titulo",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.removeDuplicates",
+      "typeVersion": 2,
+      "position": [
+        1824,
+        -32
+      ],
+      "id": "32567ae3-a53c-4dc7-a6b9-dbf84ad0f66f",
+      "name": "Deduplicação"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "02adf1a7-a733-43fe-a045-3057e5d4e9d9",
+              "leftValue": "={{ $json.categoria }}",
+              "rightValue": "Estágio TI",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            },
+            {
+              "id": "6d23442d-5107-4463-91d4-a92914c673e0",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "sênior|senior|pleno|especialista|coordenador|gerente",
+              "operator": {
+                "type": "string",
+                "operation": "notRegex"
+              }
+            },
+            {
+              "id": "cb63afec-9f1d-4f88-ab9e-e12a099e461e",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "consultoria|controladoria|contabilidade|varejo|bilingue|suprimentos|cnh|volante|compliance|gastronomia|restaurante|propaganda|marketing|mkt|contabil|financas|finanças|finance|juridico|jurídico|sinistros|engenharia|imobiliario|comercial|investimento|logistica|farmacovigilancia|farmaceutica|fiscal|tributário|transportes|vendas|vendedor|corretor|nutricao|enfermagem|fisioterapia|psicologia|advocacia|advogado|professor|docente|médico|medico",
+              "operator": {
+                "type": "string",
+                "operation": "notRegex"
+              }
+            },
+            {
+              "id": "4f6908d8-1404-4c71-b789-1aa50c27bcae",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "ti|tecnologia|dados|sistemas|suporte|bi|sql|mysql|analista|auxiliar|assistente|estagio|estágio|estagiario|desenvolvedor|programador|redes|infraestrutura|help.?desk|dashboard|kpi|python|tech|excel|power.?bi|windows|linux|server|etl|hardware|software|database|n1|n2|devops|qa|scrum|docker|tasy|mv|hospitalar|saude|clinica|assistencial|agendamento|escriturario|service.?desk|backoffice|informatica|automacao|inteligência",
+              "operator": {
+                "type": "string",
+                "operation": "regex"
+              }
+            },
+            {
+              "id": "1426b5d5-bf4d-4931-9a1a-e6c69c513ca1",
+              "leftValue": "={{ $json.redirect_url ? $json.redirect_url.toLowerCase() : $json.job_apply_link ? $json.job_apply_link.toLowerCase() : '' }}",
+              "rightValue": "emprego.com",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.3,
+      "position": [
+        2304,
+        -400
+      ],
+      "id": "3dfd81e0-d002-4775-88a3-c25607fe8e95",
+      "name": "Filter - Estágio TI"
+    },
+    {
+      "parameters": {
+        "numberInputs": 10
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        1456,
+        48
+      ],
+      "id": "ba4f5344-71b1-44c6-8b4b-775cb3208465",
+      "name": "Merge - 2"
+    },
+    {
+      "parameters": {
+        "numberInputs": 10
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        1456,
+        -464
+      ],
+      "id": "1ce36751-4397-42b4-b53c-939a0716c278",
+      "name": "Merge 1"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "d7dd56a2-e173-473c-8706-7fdfc4e5b619",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "sênior|senior|pleno|especialista|coordenador|gerente",
+              "operator": {
+                "type": "string",
+                "operation": "notRegex"
+              }
+            },
+            {
+              "id": "f6a90e63-5480-43e1-9772-206c0df279f7",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "consultoria|controladoria|contabilidade|varejo|bilingue|suprimentos|cnh|volante|compliance|gastronomia|restaurante|propaganda|marketing|mkt|contabil|financas|finanças|finance|juridico|jurídico|sinistros|engenharia|imobiliario|comercial|investimento|logistica|farmacovigilancia|farmaceutica|fiscal|tributário|transportes|vendas|vendedor|corretor|nutricao|enfermagem|fisioterapia|psicologia|advocacia|advogado|professor|docente|médico|medico",
+              "operator": {
+                "type": "string",
+                "operation": "notRegex"
+              }
+            },
+            {
+              "id": "320cce8b-5589-49ce-974a-beadab5b7150",
+              "leftValue": "={{ $json.redirect_url ? $json.redirect_url.toLowerCase() : $json.job_apply_link ? $json.job_apply_link.toLowerCase() : '' }}",
+              "rightValue": "emprego.com",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            },
+            {
+              "id": "6a36dc8e-563f-43f2-8ca5-eb8f4c716c1c",
+              "leftValue": "={{ $json.categoria }}",
+              "rightValue": "CLT TI Geral",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            },
+            {
+              "id": "4bcc229e-e196-422e-a735-7883a8cb310d",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "suporte|tecnico|técnico|analista|dados|infraestrutura|helpdesk|help.?desk|service.?desk|implantacao|redes|cloud|devops|programador|desenvolvedor|sql|python|bi|power.?bi|dashboard|operador|informatica|junior|júnior|n1|n2|field.?service|backoffice|automacao|docker|sistemas|ti|tecnologia",
+              "operator": {
+                "type": "string",
+                "operation": "regex"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.3,
+      "position": [
+        2304,
+        -208
+      ],
+      "id": "22cd66da-fdb4-43b3-b97a-5bb6e3ad3f64",
+      "name": "Filter - CLT TI Geral"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "e887d6e7-8bd2-456e-888a-6300db71d44d",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "sênior|senior|pleno|especialista|coordenador|gerente",
+              "operator": {
+                "type": "string",
+                "operation": "notRegex"
+              }
+            },
+            {
+              "id": "e1a783a4-45fa-4e5c-b639-9d7440cc1f65",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "consultoria|controladoria|contabilidade|varejo|bilingue|suprimentos|cnh|volante|compliance|gastronomia|restaurante|propaganda|marketing|mkt|contabil|financas|finanças|finance|juridico|jurídico|sinistros|engenharia|imobiliario|comercial|investimento|logistica|farmacovigilancia|farmaceutica|fiscal|tributário|transportes|vendas|vendedor|corretor|nutricao|enfermagem|fisioterapia|psicologia|advocacia|advogado|professor|docente|médico|medico",
+              "operator": {
+                "type": "string",
+                "operation": "notRegex"
+              }
+            },
+            {
+              "id": "4cdca3b6-ae6a-444d-ae36-27b678d94fad",
+              "leftValue": "={{ $json.redirect_url ? $json.redirect_url.toLowerCase() : $json.job_apply_link ? $json.job_apply_link.toLowerCase() : '' }}",
+              "rightValue": "emprego.com",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            },
+            {
+              "id": "c70348de-175a-471f-993a-a915dac0caeb",
+              "leftValue": "={{ $json.categoria }}",
+              "rightValue": "CLT TI Hospitalar",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            },
+            {
+              "id": "6f273259-98e3-4f05-a56e-d1eebf964ce7",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "tasy|mv|siga|hospitalar|saude|saúde|clinica|clínica|assistencial|sistemas|suporte|analista|implantacao|ti|tecnologia|informatica|einstein|sirio|beneficencia|santa.?casa|fleury|dasa|hcor|sabara|oswaldo|spdm|seconci|hapvida|unimed|amil|prevent|marcelina|incor|icesp|hcfmusp",
+              "operator": {
+                "type": "string",
+                "operation": "regex"
+              }
+            },
+            {
+              "id": "758809db-651a-4cce-a03d-491b5986c1f4",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "médico",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            },
+            {
+              "id": "24a25653-e9b0-4be1-8b0e-1020ebd5bc6e",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "enfermeiro",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            },
+            {
+              "id": "a53345eb-a4bf-44b5-a9a3-8215f0a0a5e5",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "farmaceutico",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.3,
+      "position": [
+        2304,
+        -32
+      ],
+      "id": "ae5e54a8-7feb-4785-a109-7e4eb8109b7d",
+      "name": "Filter - CLT TI Hospitalar"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "01698711-ca95-456d-9c94-ff579e0b5096",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "sênior|senior|pleno|especialista|coordenador|gerente",
+              "operator": {
+                "type": "string",
+                "operation": "notRegex"
+              }
+            },
+            {
+              "id": "c203e0ac-aada-49c4-ad5f-5ca91f26b82b",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "consultoria|controladoria|contabilidade|varejo|bilingue|suprimentos|cnh|volante|compliance|gastronomia|restaurante|propaganda|marketing|mkt|contabil|financas|finanças|finance|juridico|jurídico|sinistros|engenharia|imobiliario|comercial|investimento|logistica|farmacovigilancia|farmaceutica|fiscal|tributário|transportes|vendas|vendedor|corretor|nutricao|enfermagem|fisioterapia|psicologia|advocacia|advogado|professor|docente|médico|medico",
+              "operator": {
+                "type": "string",
+                "operation": "notRegex"
+              }
+            },
+            {
+              "id": "8ca0093b-2dce-4802-b650-c2d0efc3e5e2",
+              "leftValue": "={{ $json.redirect_url ? $json.redirect_url.toLowerCase() : $json.job_apply_link ? $json.job_apply_link.toLowerCase() : '' }}",
+              "rightValue": "emprego.com",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            },
+            {
+              "id": "7c8ea3e2-d1ae-43b9-9ae2-a13e79094de3",
+              "leftValue": "={{ $json.categoria }}",
+              "rightValue": "CLT Adm Hospitalar",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            },
+            {
+              "id": "ab8285ae-daac-4759-ad07-9dd55946316c",
+              "leftValue": "{{ $json.titulo.toLowerCase() }}",
+              "rightValue": "escrituraria|escriturário|auxiliar|assistente|recepcionista|atendente|agendamento|regulacao|regulação|nir|ambulatorio|ambulatório|hospitalar|saude|saúde|clinica|administrativo|einstein|sirio|beneficencia|santa.?casa|fleury|dasa|hcor|sabara|spdm|seconci|hapvida|unimed|amil|prevent|marcelina",
+              "operator": {
+                "type": "string",
+                "operation": "regex"
+              }
+            },
+            {
+              "id": "68d0dcfe-db6e-499d-ab74-173559fde7f8",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "médico",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            },
+            {
+              "id": "4e6bc872-9708-4d5c-91b9-842d450725b2",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "=enfermeiro",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            },
+            {
+              "id": "b1557cb3-ae6d-4def-aa57-8500014ee7e8",
+              "leftValue": "= {{ $json.titulo.toLowerCase() }}  ",
+              "rightValue": "farmaceutico",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.3,
+      "position": [
+        2304,
+        160
+      ],
+      "id": "b246cb40-fb70-4447-8b5d-83de3f0cb3d2",
+      "name": "Filter - CLT Adm Hospitalar"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "a1104c26-153f-4808-96a4-afb62d6fded3",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "sênior|senior|pleno|especialista|coordenador|gerente",
+              "operator": {
+                "type": "string",
+                "operation": "notRegex"
+              }
+            },
+            {
+              "id": "f3089968-b12a-47d5-9231-cc1ae84012b3",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "consultoria|controladoria|contabilidade|varejo|bilingue|suprimentos|cnh|volante|compliance|gastronomia|restaurante|propaganda|marketing|mkt|contabil|financas|finanças|finance|juridico|jurídico|sinistros|engenharia|imobiliario|comercial|investimento|logistica|farmacovigilancia|farmaceutica|fiscal|tributário|transportes|vendas|vendedor|corretor|nutricao|enfermagem|fisioterapia|psicologia|advocacia|advogado|professor|docente|médico|medico",
+              "operator": {
+                "type": "string",
+                "operation": "notRegex"
+              }
+            },
+            {
+              "id": "e7c2726c-3718-4493-96a5-fb7ef3ee8073",
+              "leftValue": "={{ $json.redirect_url ? $json.redirect_url.toLowerCase() : $json.job_apply_link ? $json.job_apply_link.toLowerCase() : '' }}",
+              "rightValue": "emprego.com",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            },
+            {
+              "id": "dc4df508-c4db-4309-82a4-1811c6ffab8a",
+              "leftValue": "={{ $json.categoria }}",
+              "rightValue": "CLT Adm Geral",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            },
+            {
+              "id": "0b455fa2-39d0-423a-922c-2dee307d8512",
+              "leftValue": "={{ $json.titulo.toLowerCase() }}",
+              "rightValue": "assistente|auxiliar|administrativo|recepcionista|atendente|backoffice|back.?office|operacional|escrituraria|agendamento|suporte|junior|júnior|trainee|temporario|porto.?seguro|bradesco|itau|santander|shopee|nestle|amazon|penso|senac|ifood",
+              "operator": {
+                "type": "string",
+                "operation": "regex"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.3,
+      "position": [
+        2304,
+        400
+      ],
+      "id": "ac907ad5-f613-4fba-b9dc-dd7b7a95bc8f",
+      "name": "Filter - CLT Adm Geral"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AQ.Ab8RN6LorTNAU3d3wHVk2wtxmGuZ1oe5x0ti9xOuNqts2DvrNA",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"contents\": [\n    {\n      \"parts\": [\n        {\n          \"text\": \"Você é um assistente de RH analisando vagas de emprego para uma candidata específica.\\n\\nPERFIL DA CANDIDATA:\\n- Estudante de Gestão de TI (cursando, previsão de formatura: julho/2027)\\n- Experiência: 4 anos como Escriturária Hospitalar (SPDM) e Auxiliar Administrativo (SECONCI)\\n- Skills técnicas: Power BI, SQL/MySQL, Excel avançado, Python (básico), n8n, Docker, Windows Server, Linux, redes (DHCP, DNS, TCP/IP), suporte técnico N1/N2\\n- Sistemas hospitalares: Tasy, SIGA, SIRESP\\n- Certificações: Red Hat (RH124, RH134), Google Cloud, Google IA\\n- Busca: estágio em TI/dados OU CLT em TI/dados/hospitalar/administrativo em São Paulo\\n\\nVAGA PARA ANALISAR:\\nTítulo: {{ $json.titulo || $json.job_title || $json.title }}\\nEmpresa: {{ $json.empresa || $json.employer_name || $json.company?.display_name }}\\nCategoria: {{ $json.categoria }}\\nDescrição: {{ ($json.description || $json.job_description || '').substring(0, 800) }}\\n\\nAnalise se essa vaga é adequada para o perfil acima.\\n\\nResponda APENAS neste formato JSON, sem explicações adicionais:\\n{\\\"decisao\\\": \\\"APROVADA\\\" ou \\\"REPROVADA\\\", \\\"motivo\\\": \\\"motivo em 1 linha de até 100 caracteres\\\"}\"\n        }\n      ]\n    }\n  ]\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        2848,
+        -16
+      ],
+      "id": "9f33d025-1cb7-43ef-a810-cce6a6a0de33",
+      "name": "Agente Gemini",
+      "notesInFlow": true,
+      "alwaysOutputData": true,
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "c16b1d4a-1580-47ae-b08f-27082f3d68c6",
+              "leftValue": "={{ $json.candidates[0].content.parts[0].text }}",
+              "rightValue": "APROVADA",
+              "operator": {
+                "type": "string",
+                "operation": "contains"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        3072,
+        -16
+      ],
+      "id": "9e25959e-2e0b-4581-9612-73299e9cf92f",
+      "name": "IF - Decisão IA"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "https://docs.google.com/spreadsheets/d/1K9dcTRyWdZoqMA-k2V5BzJxfIkK_xR_-XhJTXBg_gJE/edit?usp=sharing",
+          "mode": "url"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "apro",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Data": "={{ $now.format('dd/MM/yyyy') }}",
+            "Categoria": "={{ $json.categoria }}",
+            "Título ": "={{ $json.titulo || $json.job_title || $json.title }}",
+            "Empresa": "={{ $json.empresa || $json.employer_name || $json.company?.display_name }}",
+            "Localização ": "={{ $json.location?.display_name || $json.job_city || '' }}",
+            "Fonte": "={{ $json.fonte }}",
+            "Decisão IA": "={{ $json.candidates[0].content.parts[0].text.includes('APROVADA') ? 'APROVADA' : 'REPROVADA' }}",
+            "Motivo IA": "={{ $json.candidates[0].content.parts[0].text }}",
+            "Link": "={{ $json.redirect_url || $json.job_apply_link || $json.link }}",
+            "Status": "``"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Data",
+              "displayName": "Data",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Categoria",
+              "displayName": "Categoria",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Título ",
+              "displayName": "Título ",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Empresa",
+              "displayName": "Empresa",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Localização ",
+              "displayName": "Localização ",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Fonte",
+              "displayName": "Fonte",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Decisão IA",
+              "displayName": "Decisão IA",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Motivo IA",
+              "displayName": "Motivo IA",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Link",
+              "displayName": "Link",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        3376,
+        -160
+      ],
+      "id": "b0027a75-7ba6-4bf8-8439-b3b997be016a",
+      "name": "Sheets - Aprovadas",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "ZTW5XFmlrgP3z9YG",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "https://docs.google.com/spreadsheets/d/1K9dcTRyWdZoqMA-k2V5BzJxfIkK_xR_-XhJTXBg_gJE/edit?usp=sharing",
+          "mode": "url"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "repro",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Data": "={{ $now.format('dd/MM/yyyy') }}",
+            "Categoria": "={{ $json.categoria }}",
+            "Título ": "={{ $json.titulo || $json.job_title || $json.title }}",
+            "Empresa": "={{ $json.empresa || $json.employer_name || $json.company?.display_name }}",
+            "Localização ": "={{ $json.location?.display_name || $json.job_city || '' }}",
+            "Fonte": "={{ $json.fonte }}",
+            "Decisão IA": "={{ $json.candidates[0].content.parts[0].text.includes('APROVADA') ? 'APROVADA' : 'REPROVADA' }}",
+            "Motivo IA": "={{ $json.candidates[0].content.parts[0].text }}",
+            "Link": "={{ $json.redirect_url || $json.job_apply_link || $json.link }}",
+            "Status": "``"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Data",
+              "displayName": "Data",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Categoria",
+              "displayName": "Categoria",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Título ",
+              "displayName": "Título ",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Empresa",
+              "displayName": "Empresa",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Localização ",
+              "displayName": "Localização ",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Fonte",
+              "displayName": "Fonte",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Decisão IA",
+              "displayName": "Decisão IA",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Motivo IA",
+              "displayName": "Motivo IA",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Link",
+              "displayName": "Link",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        3376,
+        128
+      ],
+      "id": "cb5e22ab-4d09-4661-a8a1-0ec79da9a616",
+      "name": "Sheets - Reprovadas",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "ZTW5XFmlrgP3z9YG",
+          "name": "Google Sheets account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Adzuna - Estágio TI",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Adzuna - CLT TI Geral",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Adzuna - CLT TI Hospitalar:",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Adzuna - CLT Adm Hospitalar:",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Adzuna - CLT Adm Geral:",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "JSearch - Estágio TI",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "JSearch - CLT TI Geral",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "JSearch - CLT TI Hospitalar",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Jooble - Estágio TI",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Jooble - CLT TI Geral",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Jooble - CLT TI Hospitalar",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Jooble - CLT Adm Hospitalar",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Jooble - CLT Adm Geral",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Adzuna - Estágio TI": {
+      "main": [
+        [
+          {
+            "node": "Split - Adzuna Estágio TI",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Adzuna - CLT TI Geral": {
+      "main": [
+        [
+          {
+            "node": "Split - Adzuna CLT TI Geral",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Adzuna - CLT TI Hospitalar:": {
+      "main": [
+        [
+          {
+            "node": "Split - Adzuna CLT TI Hospitalar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Adzuna - CLT Adm Hospitalar:": {
+      "main": [
+        [
+          {
+            "node": "Split - Adzuna CLT Adm Hospitalar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split - Adzuna Estágio TI": {
+      "main": [
+        [
+          {
+            "node": "Set - Adzuna Estágio TI",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split - Adzuna CLT TI Hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Set - Adzuna CLT TI Hospitalar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split - Adzuna CLT TI Geral": {
+      "main": [
+        [
+          {
+            "node": "Set - Adzuna CLT TI Geral",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split - Adzuna CLT Adm Hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Set - Adzuna CLT Adm Hospitalar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split - Adzuna CLT Adm Geral": {
+      "main": [
+        [
+          {
+            "node": "Set - Adzuna CLT Adm Geral",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Adzuna - CLT Adm Geral:": {
+      "main": [
+        [
+          {
+            "node": "Split - Adzuna CLT Adm Geral",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "JSearch - Estágio TI": {
+      "main": [
+        [
+          {
+            "node": "Split - JSearch Estagio TI",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split - JSearch Estagio TI": {
+      "main": [
+        [
+          {
+            "node": "Set - JSearch Estagio TI",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split - JSearch CLT Ti Geral": {
+      "main": [
+        [
+          {
+            "node": "Set - JSearch CLT TI Geral",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split - JSearch CLT Ti Hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Set - JSearch CLT TI Hospitalar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "JSearch - CLT TI Geral": {
+      "main": [
+        [
+          {
+            "node": "Split - JSearch CLT Ti Geral",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "JSearch - CLT TI Hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Split - JSearch CLT Ti Hospitalar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split - Jooble Estagio TI": {
+      "main": [
+        [
+          {
+            "node": "Set - Jooble Estagio TI",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Jooble - Estágio TI": {
+      "main": [
+        [
+          {
+            "node": "Split - Jooble Estagio TI",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Jooble - CLT TI Geral": {
+      "main": [
+        [
+          {
+            "node": "Split - Jooble CLT TI Geral",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split - Jooble CLT TI Geral": {
+      "main": [
+        [
+          {
+            "node": "Set - Jooble CLT TI Geral",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Jooble - CLT TI Hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Split - Jooble CLT TI Hospitalar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split - Jooble CLT TI Hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Split - Jooble CLT TI Hospitalar1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split - Jooble CLT Adm Hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Set - Jooble CLT Adm Hospitalar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Jooble - CLT Adm Hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Split - Jooble CLT Adm Hospitalar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split - Jooble CLT Adm Geral": {
+      "main": [
+        [
+          {
+            "node": "Set - Jooble CLT Adm Geral",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Jooble - CLT Adm Geral": {
+      "main": [
+        [
+          {
+            "node": "Split - Jooble CLT Adm Geral",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set - Adzuna Estágio TI": {
+      "main": [
+        [
+          {
+            "node": "Merge 1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set - Adzuna CLT TI Geral": {
+      "main": [
+        [
+          {
+            "node": "Merge 1",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Set - Adzuna CLT TI Hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Merge 1",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Set - Adzuna CLT Adm Hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Merge 1",
+            "type": "main",
+            "index": 3
+          }
+        ]
+      ]
+    },
+    "Set - Adzuna CLT Adm Geral": {
+      "main": [
+        [
+          {
+            "node": "Merge 1",
+            "type": "main",
+            "index": 4
+          }
+        ]
+      ]
+    },
+    "Set - JSearch Estagio TI": {
+      "main": [
+        [
+          {
+            "node": "Merge 1",
+            "type": "main",
+            "index": 5
+          }
+        ]
+      ]
+    },
+    "Set - JSearch CLT TI Geral": {
+      "main": [
+        [
+          {
+            "node": "Merge - 2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set - JSearch CLT TI Hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Merge - 2",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Set - Jooble Estagio TI": {
+      "main": [
+        [
+          {
+            "node": "Merge - 2",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Set - Jooble CLT TI Geral": {
+      "main": [
+        [
+          {
+            "node": "Merge - 2",
+            "type": "main",
+            "index": 3
+          }
+        ]
+      ]
+    },
+    "Split - Jooble CLT TI Hospitalar1": {
+      "main": [
+        [
+          {
+            "node": "Merge - 2",
+            "type": "main",
+            "index": 4
+          }
+        ]
+      ]
+    },
+    "Set - Jooble CLT Adm Hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Merge - 2",
+            "type": "main",
+            "index": 5
+          }
+        ]
+      ]
+    },
+    "Set - Jooble CLT Adm Geral": {
+      "main": [
+        [
+          {
+            "node": "Merge - 2",
+            "type": "main",
+            "index": 6
+          }
+        ]
+      ]
+    },
+    "Deduplicação": {
+      "main": [
+        [
+          {
+            "node": "Filter - Estágio TI",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Filter - CLT TI Geral",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Filter - CLT TI Hospitalar",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Filter - CLT Adm Hospitalar",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Filter - CLT Adm Geral",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge 1": {
+      "main": [
+        [
+          {
+            "node": "Deduplicação",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge - 2": {
+      "main": [
+        [
+          {
+            "node": "Deduplicação",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter - Estágio TI": {
+      "main": [
+        [
+          {
+            "node": "Agente Gemini",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter - CLT TI Geral": {
+      "main": [
+        [
+          {
+            "node": "Agente Gemini",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter - CLT TI Hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Agente Gemini",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter - CLT Adm Hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Agente Gemini",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter - CLT Adm Geral": {
+      "main": [
+        [
+          {
+            "node": "Agente Gemini",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Agente Gemini": {
+      "main": [
+        [
+          {
+            "node": "IF - Decisão IA",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IF - Decisão IA": {
+      "main": [
+        [
+          {
+            "node": "Sheets - Aprovadas",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Sheets - Reprovadas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "versionId": "592ca0c0-395c-4268-b84d-651b01ed434e",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "cec9a805ddd65a572132f56d11a8918a4ed38c8a515303cb520933036a71f147"
+  },
+  "nodeGroups": [],
+  "id": "E77k1wdgcAGBtajm",
+  "tags": []
+}
