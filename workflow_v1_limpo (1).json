@@ -1,0 +1,775 @@
+{
+  "name": "My workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 6
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.3,
+      "position": [
+        0,
+        48
+      ],
+      "id": "18cc9d40-14cf-4c1a-897c-3c987c2d3c14",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "results",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        624,
+        96
+      ],
+      "id": "2d80c231-c5fb-465c-809e-e2ec62d4764f",
+      "name": "Split Out1"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "results",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        624,
+        480
+      ],
+      "id": "58ada8ab-da73-42c5-811a-f3950375f919",
+      "name": "Split Out3"
+    },
+    {
+      "parameters": {
+        "url": "https://api.adzuna.com/v1/api/jobs/br/search/1",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "app_id",
+              "value": "SEU_ADZUNA_APP_ID"
+            },
+            {
+              "name": "app_key",
+              "value": "SEU_ADZUNA_APP_KEY"
+            },
+            {
+              "name": "results_per_page",
+              "value": "20"
+            },
+            {
+              "name": "what_or",
+              "value": "estagio-ti estagio-tecnologia estagio-suporte estagio-service-desk estagio-infraestrutura estagio-redes estagio-sistemas estagio-desenvolvimento estagio-python estagio-dados estagio-bi estagio-analytics estagio-sql estagio-help-desk estagio-cloud estagio-devops estagio-banco-de-dados estagio-power-bi"
+            },
+            {
+              "name": "where",
+              "value": "São Paulo"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        384,
+        -272
+      ],
+      "id": "77499c5e-0730-44a7-b8cd-f69242a57bfd",
+      "name": "estagio ti"
+    },
+    {
+      "parameters": {
+        "url": "https://api.adzuna.com/v1/api/jobs/br/search/1",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "app_id",
+              "value": "SEU_ADZUNA_APP_ID"
+            },
+            {
+              "name": "app_key",
+              "value": "SEU_ADZUNA_APP_KEY"
+            },
+            {
+              "name": "results_per_page",
+              "value": "20"
+            },
+            {
+              "name": "what_or",
+              "value": "suporte-tecnico-jr suporte-n1 help-desk service-desk analista-ti-jr analista-sistemas-jr analista-dados-jr bi-jr assistente-ti tecnico-informatica tecnico-suporte implantacao-sistemas analista-implantacao analista-infraestrutura-jr operador-ti field-service chamados-ti"
+            },
+            {
+              "name": "where",
+              "value": "São Paulo"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        384,
+        -96
+      ],
+      "id": "8a372a0d-fb2a-4839-9733-9843a818146b",
+      "name": "clt ti geral"
+    },
+    {
+      "parameters": {
+        "url": "https://api.adzuna.com/v1/api/jobs/br/search/1",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "app_id",
+              "value": "SEU_ADZUNA_APP_ID"
+            },
+            {
+              "name": "app_key",
+              "value": "SEU_ADZUNA_APP_KEY"
+            },
+            {
+              "name": "results_per_page",
+              "value": "20"
+            },
+            {
+              "name": "what_or",
+              "value": "analista-sistemas-hospitalares analista-tasy analista-mv analista-ti-hospitalar analista-indicadores-saude bi-hospitalar analista-dados-hospitalares analista-assistencial implantacao-sistemas-hospitalares suporte-hospitalar"
+            },
+            {
+              "name": "where",
+              "value": "São Paulo"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        384,
+        96
+      ],
+      "id": "b7d501c9-f1f0-4885-be52-63f7c3c0a544",
+      "name": "clt ti hospitalar"
+    },
+    {
+      "parameters": {
+        "url": "https://api.adzuna.com/v1/api/jobs/br/search/1",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "app_id",
+              "value": "SEU_ADZUNA_APP_ID"
+            },
+            {
+              "name": "app_key",
+              "value": "SEU_ADZUNA_APP_KEY"
+            },
+            {
+              "name": "results_per_page",
+              "value": "20"
+            },
+            {
+              "name": "what_or",
+              "value": "assistente-administrativo auxiliar-administrativo analista-administrativo-jr assistente-operacional analista-operacional backoffice controle-operacional business-support recepcionista atendente-recepcao"
+            },
+            {
+              "name": "where",
+              "value": "São Paulo"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        384,
+        480
+      ],
+      "id": "41244f1a-9578-478c-a94d-efd6bb20bf02",
+      "name": "clt adm geral"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "5891560b-dbf1-4455-8c2e-f2abfa49fbd0",
+              "leftValue": "={{ $json.title.toLowerCase() }}",
+              "rightValue": "ti|tecnologia|dados|api|homeoffice|hibrido|híbrido|sistemas|suporte|bi|sql|mysql|analista|auxiliar|assistente|administrativo|recepcionista|atendente|estagio|estágio|estagiario|estagiária|desenvolvedor|programador|redes|infraestrutura|help.?desk|dashboard|kpi|python|tech|excel|automação|n8n|power.?bi|windows|linux|server|dhcp|dns|etl|hardware|software|database|banco.?de.?dados|n1|n2|nível.?1|nível.?2|gpo|tcp.?ip|active.?directory|google.?cloud|fastapi|css|cloud|aws|azure|ux|ui|frontend|backend|fullstack|devops|qa|testes|scrum|agile|crm|erp|jira|git|github|trainee|aprendiz|jovem.?aprendiz|junior|júnior|tecnico|técnico|operador|implantacao|implantação|field.?service|service.?desk|backoffice|back.?office|indicadores|mis|analytics|escriturario|escriturária|office|totvs|oracle|sap|tableau|docker|tasy|mv|siga|nir|regulacao|regulação|ambulatorio|ambulatório|hospitalar|saude|saúde|clinica|clínica|assistencial|agendamento|internacao|internação|temporario|temporário|pcd",
+              "operator": {
+                "type": "string",
+                "operation": "regex"
+              }
+            },
+            {
+              "id": "62bab54e-8666-48ab-8cbf-7697c507e814",
+              "leftValue": "=  {{ $json.title.toLowerCase() }}",
+              "rightValue": "consultoria|controladoria|contabilidade|varejo|bilingue|suprimentos|cnh|volante|compliance|gastronomia|restaurante|propaganda|marketing|mkt|contabil|contábil|contabilidade|financas|finanças|finance|juridico|jurídico|sinistros|engenharia|imobiliario|imobiliário|comercial|investimento|logistica|logística|farmacovigilancia|farmacovigilância|farmaceutica|farmacêutica|fiscal|varejo|tributário|transportes|vendas|vendedor|corretor|nutricao|nutrição|enfermagem|fisioterapia|psicologia|advocacia|advogado|professor|docente",
+              "operator": {
+                "type": "string",
+                "operation": "notRegex"
+              }
+            },
+            {
+              "id": "cb6cc2e5-2402-490c-b59d-efb4fe922fdd",
+              "leftValue": "={{ $json.redirect_url.toLowerCase() }}",
+              "rightValue": "emprego.com",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            },
+            {
+              "id": "ab4cac86-738f-4722-92c5-f77d4c32d3a5",
+              "leftValue": "={{ $json.title.toLowerCase() }}",
+              "rightValue": "sênior|senior|pleno|especialista|coordenador|gerente",
+              "operator": {
+                "type": "string",
+                "operation": "notRegex"
+              }
+            },
+            {
+              "id": "92c4bd11-a672-4210-8b22-b380f437c007",
+              "leftValue": "={{ $json.description.toLowerCase() }}",
+              "rightValue": "graduação completa|graduação concluída|superior completo|ensino superior completo|graduado|formação completa",
+              "operator": {
+                "type": "string",
+                "operation": "notRegex"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": "={{ false }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.3,
+      "position": [
+        1312,
+        -16
+      ],
+      "id": "39b3c3a5-b39b-4aa0-8c8c-7607d824a53b",
+      "name": "Filter"
+    },
+    {
+      "parameters": {
+        "fromEmail": "seu-email@gmail.com",
+        "toEmail": "seu-email@gmail.com",
+        "subject": "=Novas vagas encontradas - {{ $now.format('dd/MM/yyyy') }}",
+        "html": "=<h2>Vagas encontradas hoje - {{ $now.format('dd/MM/yyyy') }}</h2>\n{{ $json.vagas.map(v => `\n  <p><strong>Categoria:</strong> ${v.categoria}</p>\n  <p><strong>Vaga:</strong> ${v.title}</p>\n  <p><strong>Empresa:</strong> ${v.company?.display_name || 'Não informado'}</p>\n  <p><strong>Local:</strong> ${v.location?.display_name || 'Não informado'}</p>\n  <p><a href=\"${v.redirect_url}\">Ver vaga e se candidatar</a></p>\n  <hr>\n`).join('') }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1728,
+        -16
+      ],
+      "id": "15b7a446-e7e1-46f4-8068-7f2c0dcf28c6",
+      "name": "Send an Email",
+      "webhookId": "c14f22ad-cb62-408f-aa54-bfe0748fd09d",
+      "credentials": {
+        "smtp": {
+          "id": "6gS9inoUCYBklZrx",
+          "name": "SMTP account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "results",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        624,
+        -96
+      ],
+      "id": "541a97a2-84bd-4e2a-a0ef-d0f3567d4ed6",
+      "name": "Split Out2"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "results",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        624,
+        -272
+      ],
+      "id": "cd2c262d-3927-4b91-a44a-22f04b08f36d",
+      "name": "Split Out"
+    },
+    {
+      "parameters": {
+        "aggregate": "aggregateAllItemData",
+        "destinationFieldName": "vagas",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.aggregate",
+      "typeVersion": 1,
+      "position": [
+        1520,
+        -16
+      ],
+      "id": "80419249-76b1-4bae-b024-fd38e584912a",
+      "name": "Aggregate",
+      "executeOnce": false
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "results",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        624,
+        288
+      ],
+      "id": "95e06e51-fb5b-4e3b-bf63-32f8bec68d72",
+      "name": "Split Out4"
+    },
+    {
+      "parameters": {
+        "url": "https://api.adzuna.com/v1/api/jobs/br/search/1",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "app_id",
+              "value": "SEU_ADZUNA_APP_ID"
+            },
+            {
+              "name": "app_key",
+              "value": "SEU_ADZUNA_APP_KEY"
+            },
+            {
+              "name": "results_per_page",
+              "value": "20"
+            },
+            {
+              "name": "what_or",
+              "value": "escriturario-hospitalar auxiliar-administrativo-hospitalar assistente-administrativo-hospitalar central-agendamento regulacao nir ambulatorio recepcao-hospitalar atendente-hospitalar agendamento-medico"
+            },
+            {
+              "name": "where",
+              "value": "São Paulo"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        384,
+        288
+      ],
+      "id": "d7e860e7-be7d-4c60-9ec2-1fe5ee1c8f62",
+      "name": "clt adm hospitalar"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "fe4385a5-d206-44de-937a-a2bca8676dcc",
+              "name": "categoria",
+              "value": "Estágio TI",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        848,
+        -272
+      ],
+      "id": "52a443d5-8c7f-4d80-be4b-b1a2d8d78a18",
+      "name": "estagio ti1"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "3b3ddfe5-2792-4e56-907e-066bf5a06c40",
+              "name": "categoria",
+              "value": "clt ti geral",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        848,
+        -96
+      ],
+      "id": "75591770-2449-4625-acf3-b7e31fa7548d",
+      "name": "clt ti geral1"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "c68c61cf-7c95-42dc-8852-7a2e4df810da",
+              "name": "categoria",
+              "value": "CLT TI Hospitalar",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        848,
+        96
+      ],
+      "id": "a50812af-6e15-4e2a-821c-3dd39d237c8a",
+      "name": "clt ti hospitalar1"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "62ce6603-7c78-418b-a212-8f509cd25af2",
+              "name": "categoria",
+              "value": "clt adm hospitalar",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        848,
+        288
+      ],
+      "id": "fbe2f6b6-7914-45c7-8451-e44bbfad2348",
+      "name": "clt adm hospitalar1"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "62ce6603-7c78-418b-a212-8f509cd25af2",
+              "name": "categoria",
+              "value": "clt adm geral",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        848,
+        480
+      ],
+      "id": "0e54ca9f-43ce-4d6c-b86c-9256e34ae8b3",
+      "name": "clt adm geral1"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "clt ti hospitalar",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "clt ti geral",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "clt adm geral",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "estagio ti",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "clt adm hospitalar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "estagio ti": {
+      "main": [
+        [
+          {
+            "node": "Split Out",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "clt ti geral": {
+      "main": [
+        [
+          {
+            "node": "Split Out2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "clt ti hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Split Out1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "clt adm geral": {
+      "main": [
+        [
+          {
+            "node": "Split Out3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Out1": {
+      "main": [
+        [
+          {
+            "node": "clt ti hospitalar1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Out3": {
+      "main": [
+        [
+          {
+            "node": "clt adm geral1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter": {
+      "main": [
+        [
+          {
+            "node": "Aggregate",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Out": {
+      "main": [
+        [
+          {
+            "node": "estagio ti1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Out2": {
+      "main": [
+        [
+          {
+            "node": "clt ti geral1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Aggregate": {
+      "main": [
+        [
+          {
+            "node": "Send an Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Out4": {
+      "main": [
+        [
+          {
+            "node": "clt adm hospitalar1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "clt adm hospitalar": {
+      "main": [
+        [
+          {
+            "node": "Split Out4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "estagio ti1": {
+      "main": [
+        [
+          {
+            "node": "Filter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "clt ti geral1": {
+      "main": [
+        [
+          {
+            "node": "Filter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "clt ti hospitalar1": {
+      "main": [
+        [
+          {
+            "node": "Filter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "clt adm geral1": {
+      "main": [
+        [
+          {
+            "node": "Filter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "clt adm hospitalar1": {
+      "main": [
+        [
+          {
+            "node": "Filter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "versionId": "3b9a8976-335c-44c4-a3c2-c2b89492b21d",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "cec9a805ddd65a572132f56d11a8918a4ed38c8a515303cb520933036a71f147"
+  },
+  "nodeGroups": [],
+  "id": "bv4bqgR1kbRa7BF6",
+  "tags": []
+}
